@@ -1,0 +1,16 @@
+{
+	"$schema": "https://schemas.wp.org/trunk/block.json",
+	"apiVersion": 3,
+	"name": "tecnologia-geek-author-box/box",
+	"title": "Tecnologia Geek Author Box",
+	"category": "widgets",
+	"icon": "id-alt",
+	"description": "Modern author box with photo, role, bio and social profiles.",
+	"textdomain": "tecnologia-geek-author-box",
+	"editorScript": "file:./index.js",
+	"attributes": {
+		"authorId": { "type": "number", "default": 0 },
+		"layout": { "type": "string", "default": "" }
+	},
+	"supports": { "html": false }
+}
