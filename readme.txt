@@ -2,9 +2,9 @@
 Contributors: yasminmultiservice809
 Tags: author box, author bio, author profile, social profiles, byline
 Requires at least: 6.0
-Tested up to: 7.1
+Tested up to: 7.2
 Requires PHP: 7.4
-Stable tag: 1.1.1
+Stable tag: 1.1.2
 License: GPLv2 or later
 License URI: https://www.gnu.org/licenses/gpl-2.0.html
 
@@ -61,6 +61,10 @@ Yes: use the Tecnologia Geek Author Box block in the editor, or the shortcode `[
 3. Plugin settings: layout, accent color and display options.
 
 == Changelog ==
+
+= 1.1.2 =
+* Verified compatibility with WordPress 7.2.
+* Plugin listing completed with banner, icon and screenshots.
 
 = 1.1.1 =
 * New name: Tecnologia Geek Author Box (new slug tecnologia-geek-author-box), as requested in the WordPress.org review.

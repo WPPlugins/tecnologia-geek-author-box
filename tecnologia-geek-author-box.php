@@ -3,7 +3,7 @@
  * Plugin Name:       Tecnologia Geek Author Box
  * Plugin URI:        https://tecnologiageek.com/plugins/
  * Description:       A modern author box by Tecnologia Geek: photo, role, bio and social profiles, custom public name, block and shortcode.
- * Version:           1.1.1
+ * Version:           1.1.2
  * Requires at least: 6.0
  * Requires PHP:      7.4
  * Author:            Tecnologia Geek
@@ -19,7 +19,7 @@ if ( ! defined( 'ABSPATH' ) ) {
 	exit;
 }
 
-define( 'AUTOR_GEEK_VERSION', '1.1.1' );
+define( 'AUTOR_GEEK_VERSION', '1.1.2' );
 define( 'AUTOR_GEEK_FILE', __FILE__ );
 define( 'AUTOR_GEEK_DIR', plugin_dir_path( __FILE__ ) );
 define( 'AUTOR_GEEK_URL', plugin_dir_url( __FILE__ ) );
